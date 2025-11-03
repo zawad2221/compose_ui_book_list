@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="default_space_120">120dp</dimen>
+    <dimen name="default_space_20">20dp</dimen>
+    <dimen name="default_space_18">18dp</dimen>
+    <dimen name="default_space_16">16dp</dimen>
+    <dimen name="default_space_12">12dp</dimen>
+    <dimen name="default_space_10">10dp</dimen>
+    <dimen name="default_space_8">8dp</dimen>
+    <dimen name="default_space_6">6dp</dimen>
+    <dimen name="default_space_4">4dp</dimen>
+    <dimen name="default_space_2">2dp</dimen>
+</resources>
